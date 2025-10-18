@@ -1,0 +1,206 @@
+* {
+    list-style: none;
+
+}
+
+header {
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 999;
+
+    
+}
+
+header div img {
+    height: 50px;
+}
+
+header div i {
+    font-size: 25px;
+}
+
+.midHeader ul li {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.sliderr{
+    width: 1520px;
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+}
+
+.sliderr img{
+    margin: 0px 10px;
+    
+}
+
+.bottomHeader {
+    font-size: 15px;
+   
+    background-color: rgb(58, 58, 58);
+    padding: 15px 0px;
+   
+} 
+
+.btnn{
+    position: absolute;
+    right: 10px;
+   
+    font-size: 18px;
+    
+}
+
+
+.carousel-indicators [data-bs-target] {
+    background-color: #534646 !important;
+}
+
+
+
+
+.carousel-indicators {
+    bottom: -40px;
+}
+
+.main {
+    width: 100%;
+
+    display: flex;
+    margin: 25px auto;
+    text-align: center;
+    justify-content: center;
+}
+
+.main img {
+    width: 100%;
+}
+
+
+.cube{
+    padding-left: 10%;
+   
+}
+
+.cube p{
+    font-size: 18px;
+}
+
+.sawai{
+    padding-left: 10%;
+    margin-top: 20px;
+    background-color: #F5F5F5;
+    padding-top: 20px;
+}
+
+.sawi h5{
+    padding-left: 10px;
+}
+
+.tech{
+   padding-left: 10%;
+   margin: 20px 0px;
+}
+
+
+.imgg img{
+    padding-left: 10%;
+    justify-content: space-between;
+
+}
+
+.men{
+     width: 90%;
+     position: relative;
+}
+
+
+.men>ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+
+
+}
+
+.men>ul>li {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 15px 0px;
+
+}
+
+
+.mid-content{
+    text-align: center;
+    font-size: 15px;
+}
+.mid-content a{
+text-decoration: none;
+color: black;
+}
+.mid-content-1,.mid-content-2,.mid-content-3{
+    cursor: pointer;
+}
+.main-mid{
+    gap: 28px;
+}
+.main-mid ul{
+    list-style: none;
+}
+.subMenu {
+  position: absolute;
+  list-style: none;
+  top: 97px;
+  border-top: 3px solid grey;
+  background-color: white;
+  z-index: 1;
+  left: 0;
+  justify-content: space-around;
+  opacity: 0;
+  transform: translateY(50px);
+  visibility: hidden;
+  
+ width: 100%;
+  overflow-x: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+.subMenu>li{
+    padding: 10px;
+}
+
+.End-header{
+   position: relative; 
+}
+.li-item{
+    padding: 5px;
+    font-size: 17px;
+}
+.mid-content-1:hover .subMenu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+
+.mid-content-2:hover .subMenu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+
+.mid-content-3:hover .subMenu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+
+
+
+
+
